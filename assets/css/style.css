@@ -57,7 +57,7 @@ a:hover {
 }
 
 section {
-  scroll-margin-top: 92px;
+  scroll-margin-top: 108px;
 }
 
 .topbar {
@@ -148,6 +148,7 @@ section {
   color: var(--muted);
   font-size: 15px;
   font-weight: 650;
+  padding-block: 8px;
 }
 
 .site-nav a[aria-current],
@@ -203,7 +204,7 @@ h3 {
 }
 
 h1 {
-  font-size: clamp(40px, 4vw, 58px);
+  font-size: 48px;
   font-weight: 900;
 }
 
@@ -341,7 +342,7 @@ h1 {
 .section-head h2,
 .year-block h2,
 .page-title-band h1 {
-  font-size: clamp(30px, 4vw, 44px);
+  font-size: 42px;
 }
 
 .education-grid {
@@ -704,6 +705,7 @@ h1 {
 .footer-links span {
   color: var(--muted);
   font-size: 13px;
+  overflow-wrap: anywhere;
 }
 
 .footer-links a:hover {
@@ -748,6 +750,16 @@ input:focus-visible {
     align-items: start;
     flex-direction: column;
   }
+
+  .profile-main h1 {
+    font-size: 44px;
+  }
+
+  .section-head h2,
+  .year-block h2,
+  .page-title-band h1 {
+    font-size: 36px;
+  }
 }
 
 @media (max-width: 700px) {
@@ -756,16 +768,18 @@ input:focus-visible {
   }
 
   .topbar-inner {
-    align-items: start;
+    align-items: center;
     flex-direction: column;
     padding-block: 10px 11px;
     gap: 3px;
+    text-align: center;
   }
 
   .header-inner {
     align-items: center;
     flex-direction: column;
-    padding-block: 12px;
+    padding-block: 8px;
+    gap: 10px;
   }
 
   .site-nav {
@@ -773,6 +787,12 @@ input:focus-visible {
     justify-content: space-between;
     gap: 8px;
     overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .site-nav::-webkit-scrollbar {
+    display: none;
   }
 
   .fact-grid {
@@ -805,5 +825,62 @@ input:focus-visible {
   .section {
     padding-top: 44px;
     padding-bottom: 44px;
+  }
+
+  .topbar-inner > span {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .shell {
+    width: min(1160px, calc(100% - 32px));
+  }
+
+  .profile-main h1 {
+    font-size: 38px;
+  }
+
+  .section-head h2,
+  .year-block h2,
+  .page-title-band h1 {
+    font-size: 32px;
+  }
+
+  .portrait-frame {
+    width: min(260px, 78vw);
+    margin-inline: auto;
+  }
+
+  .education-grid article,
+  .publication-card,
+  .award-list li {
+    padding: 20px;
+  }
+
+  .award-list li {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 12px;
+  }
+
+  .award-list span {
+    justify-self: start;
+    white-space: normal;
+  }
+
+  .pub-links a {
+    min-height: 36px;
+  }
+
+  .fact-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .profile-band,
+  .section {
+    padding-top: 38px;
+    padding-bottom: 38px;
   }
 }
