@@ -1,0 +1,6 @@
+# Keep local source PDFs and working screenshots out of the deployed repository.
+/*.pdf
+/*.jpg
+/*.png
+Thumbs.db
+desktop.ini
